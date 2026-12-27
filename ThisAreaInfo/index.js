@@ -70,7 +70,6 @@ function generateMapLinks(targetPlace) {
     
 	let categories = [
 	    "地図",
-	    "天気予報",
 	    "飲食店",
 	    "宿泊施設",
 	    "病院",
@@ -79,7 +78,10 @@ function generateMapLinks(targetPlace) {
 	    "市役所",
 	    "運転免許センター",
 	    "空港",
-	    "ガソリンスタンド"
+	    "ガソリンスタンド",
+	    "コンビニ",
+	    "ドラッグストア",
+	    "24時間営業"
 	];
 	
 	categories.map(category => {
@@ -107,10 +109,10 @@ function generateDisasterLinks(targetPlace) {
 	    "台風",
 	    "花粉",
 	    "黄砂",
+	    "積雪",
 	    "避難場所",
 	    "災害情報",
 	    "防災情報",
-	    "犯罪情報",
 	    "ハザードマップ"
 	];
 	
@@ -140,6 +142,8 @@ function generateTransportationLinks(targetPlace) {
 	    "周辺バス",
 	    "高速バス",
 	    "夜行バス",
+	    "道路交通情報",
+	    "通行止め",
 	    "高速道路情報"
 	];
 	
@@ -163,15 +167,17 @@ function generateThisAreaLinks(targetPlace) {
     ulRoot.replaceChildren(); // 子要素クリア
     
 	let categories = [
-	    "ニュース",
-	    "イベント情報",
-	    "地域情報",
-	    "ゴミ　曜日",
-	    "ゴミ　分別",
 	    "観光地",
 	    "名物料理",
 	    "名産品",
-	    "有名なもの"
+	    "有名なもの",
+	    "有名人　著名人",
+	    "ニュース",
+	    "イベント情報",
+	    "地域情報",
+	    "犯罪情報",
+	    "ゴミ　曜日",
+	    "ゴミ　分別"
 	];
 	
 	categories.map(category => {
