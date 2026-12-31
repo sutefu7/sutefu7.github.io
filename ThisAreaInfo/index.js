@@ -144,7 +144,10 @@ function generateTransportationLinks(targetPlace) {
 	    "夜行バス",
 	    "道路交通情報",
 	    "通行止め",
-	    "高速道路情報"
+	    "渋滞情報",
+	    "高速道路情報",
+	    "新幹線 混雑状況",
+	    "飛行機 混雑状況"
 	];
 	
 	categories.map(category => {
